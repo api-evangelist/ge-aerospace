@@ -80,30 +80,32 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ge Aerospace Domain Security](https://apis.io/security/ge-aerospace/ge-aerospace-domain-security/)
-- [Ge Aerospace Vulnerability Disclosure](https://apis.io/security/ge-aerospace/ge-aerospace-vulnerability-disclosure/)
+- [GE Aerospace Domain Security](https://apis.io/security/ge-aerospace/ge-aerospace-domain-security/)
+- [GE Aerospace Vulnerability Disclosure](https://apis.io/security/ge-aerospace/ge-aerospace-vulnerability-disclosure/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.geaerospace.com/)
+- [Support](https://www.geaerospace.com/commercial/services/engine-maintenance-technologies/support)
+- [Security](https://www.geaerospace.com/security)
 - [Terms of service](https://www.geaerospace.com/terms-and-conditions)
 - [Privacy policy](https://www.geaerospace.com/privacy-policy)
 - [GitHub](https://github.com/GEAerospace)
 
 ## API Evangelist rating
 
-**Kin Score 4.2** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 9.1** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 43.8 |
+| Discoverability | 51.8 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Access clarity | 12.8 |
 
 **Agent readiness 0.0** — human-only
 
@@ -128,6 +130,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
